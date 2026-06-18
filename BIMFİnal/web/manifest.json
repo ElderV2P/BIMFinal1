@@ -1,0 +1,11 @@
+{
+    "name": "Akademik Planlama",
+    "short_name": "AkademikPlan",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#1565C0",
+    "theme_color": "#1565C0",
+    "description": "Akademik Planlama - BIM Final Projesi",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false
+}
